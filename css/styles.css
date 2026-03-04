@@ -1,0 +1,50 @@
+/* Navbar look similar to mockup */
+#header-nav {
+  background-color: #999;
+  border-radius: 0;
+  border: 2px solid #000;
+}
+
+.navbar-brand h1 {
+  margin: 0;
+  font-size: 1.8em;
+  font-weight: bold;
+  color: #000;
+}
+
+.navbar-brand a:hover,
+.navbar-brand a:focus {
+  text-decoration: none;
+}
+
+/* Mobile dropdown full width + background */
+#nav-list {
+  margin-top: 0;
+  margin-bottom: 0;
+  background: #fff;
+  border-top: 2px solid #000;
+}
+
+#nav-list > li {
+  border-bottom: 1px solid #000;
+}
+
+#nav-list > li > a {
+  text-align: center;
+  color: #000;
+  font-size: 1.1em;
+}
+
+/* Big content box */
+.menu-box {
+  background: #999;
+  border: 2px solid #000;
+  padding: 15px;
+  margin-top: 20px;
+  min-height: 1000px; /* hoặc bạn dán nhiều text */
+}
+
+.menu-box h3 {
+  font-weight: bold;
+  margin-top: 0;
+}
